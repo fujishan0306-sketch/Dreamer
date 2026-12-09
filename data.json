@@ -35,7 +35,7 @@
         "url": "fujishan0306@gmail.com"
       }
     ],
-    "updatedAt": "2026-12-09T15:43:51.504Z"
+    "updatedAt": "2026-12-09T15:54:39.653Z"
   },
   "categories": {
     "works": [
@@ -69,7 +69,8 @@
     "詩詞選集",
     "心理",
     "新詩",
-    "旅行"
+    "旅行",
+    "行旅哲思"
   ],
   "works": [
     {
@@ -80,7 +81,7 @@
       "status": "詩詞集",
       "tags": [
         "新詩",
-        "旅行"
+        "行旅哲思"
       ],
       "cover": "./images/work-1796096979388-cover.jpg",
       "synopsis": "在沒有米蘭.昆德拉的二月 ，借卡夫卡的故鄉，招待久別重逢是詩人。",
@@ -129,7 +130,8 @@
       "author": "Skyblue",
       "status": "詩詞集",
       "tags": [
-        "新詩"
+        "新詩",
+        "行旅哲思"
       ],
       "cover": "./images/work-poems-cover.jpg",
       "synopsis": "抑鬱的那些年，殘留下零星字句",
@@ -883,7 +885,7 @@
       "id": "corner-1796827875688",
       "title": "【下班】",
       "titleEn": "",
-      "category": "創作隨想",
+      "category": "生活碎片",
       "status": "published",
       "pinned": false,
       "showCover": true,
